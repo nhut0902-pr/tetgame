@@ -73,10 +73,10 @@ export default function LeaderboardPage() {
                                     <tr className="text-yellow-500 border-b border-yellow-500/20">
                                         <th className="py-3 text-left">Hạng</th>
                                         <th className="py-3 text-left">Người Chơi</th>
-                                        <th className="py-3 text-right">🐲</th>
-                                        <th className="py-3 text-right">🧧</th>
-                                        <th className="py-3 text-right">🐉</th>
-                                        <th className="py-3 text-right">🟦</th>
+                                        <th className="py-3 text-right hidden md:table-cell">🐲</th>
+                                        <th className="py-3 text-right hidden md:table-cell">🧧</th>
+                                        <th className="py-3 text-right hidden md:table-cell">🐉</th>
+                                        <th className="py-3 text-right hidden md:table-cell">🟦</th>
                                         <th className="py-3 text-right">Tổng</th>
                                     </tr>
                                 </thead>
@@ -97,16 +97,16 @@ export default function LeaderboardPage() {
                                                 <td className="py-4">
                                                     <span className="text-white font-semibold">{entry.playerName}</span>
                                                 </td>
-                                                <td className="py-4 text-right text-white/70">
+                                                <td className="py-4 text-right text-white/70 hidden md:table-cell">
                                                     {entry.games.dragon_race || "-"}
                                                 </td>
-                                                <td className="py-4 text-right text-white/70">
+                                                <td className="py-4 text-right text-white/70 hidden md:table-cell">
                                                     {entry.games.lucky_money || "-"}
                                                 </td>
-                                                <td className="py-4 text-right text-white/70">
+                                                <td className="py-4 text-right text-white/70 hidden md:table-cell">
                                                     {entry.games.tower_climb || "-"}
                                                 </td>
-                                                <td className="py-4 text-right text-white/70">
+                                                <td className="py-4 text-right text-white/70 hidden md:table-cell">
                                                     {entry.games["neon-dash"] || "-"}
                                                 </td>
                                                 <td className="py-4 text-right">

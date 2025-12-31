@@ -442,17 +442,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Footer */}
-      <footer className="relative z-10 py-10 border-t border-yellow-500/20 bg-[#0d1117]">
-        <div className="max-w-6xl mx-auto px-4 text-center">
-          <div className="flex items-center justify-center gap-3 mb-4">
-            <span className="text-4xl">🧧</span>
-            <span className="text-2xl font-decorative text-yellow-500">Tết Bính Ngọ 2026</span>
-          </div>
-          <p className="text-white/50">Chúc Mừng Năm Mới! An Khang Thịnh Vượng 🐴</p>
-          <p className="text-white/30 text-sm mt-4">© 2026 Tết Bính Ngọ. Thiết kế với ❤️</p>
-        </div>
-      </footer>
+
     </main>
   );
 }

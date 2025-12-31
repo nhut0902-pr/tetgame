@@ -5,6 +5,7 @@ import GlobalNotification from "@/components/ui/GlobalNotification";
 import { sql } from "@/lib/db";
 import { verifyUserToken } from "@/lib/auth";
 import MaintenanceView from "@/components/ui/MaintenanceView";
+import Footer from "@/components/ui/Footer";
 
 export const metadata: Metadata = {
   title: "Tết Bính Ngọ 2026 🐴 | Games & Lì Xì",
@@ -35,6 +36,7 @@ export default async function RootLayout({
           <>
             <GlobalNotification />
             {children}
+            <Footer />
           </>
         )}
       </body>
